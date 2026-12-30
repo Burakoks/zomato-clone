@@ -1,2 +1,2 @@
-# \#zomato-clone
+#zomato-clone
 
